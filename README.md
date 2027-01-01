@@ -1,23 +1,21 @@
 # c6s feedback
 
-This is the public feedback and support tracker for
-[c6s — Cerberus](https://c6s.app).
+Bug reports, ideas and questions about [c6s](https://c6svault.com): the iPhone and Mac
+apps, the command line tool, Console and the agent skills.
 
-Use the issue forms to:
+[Open an issue](https://github.com/c6svault/feedback/issues/new/choose) and pick a form:
 
-- report a reproducible product bug;
-- suggest a feature or workflow improvement; or
-- ask for help with installation and account access.
+- **Bug report** for something that goes wrong.
+- **Feature request** for something you miss.
+- **Help and installation** when you are stuck.
 
-Before opening an issue, search existing reports and check the
-[documentation](https://docs.c6s.app). Include the app or CLI version,
-platform, release channel, and non-sensitive diagnostic details when relevant.
+Search the [existing issues](https://github.com/c6svault/feedback/issues) first. Say which
+app or CLI version you use and on which system.
 
 ## Never post secrets
 
-Do not include passwords, API keys, tokens, private keys, recovery material, vault
-exports, unredacted logs, or personal data. For a suspected vulnerability, stop and
-follow the private process in the [security policy](https://github.com/c6svault/.github/blob/main/SECURITY.md).
+Issues are public. Leave out passwords, keys, tokens, recovery kits, vault exports,
+unredacted logs and personal data.
 
-Product source repositories remain private during the beta. This tracker contains no
-application source code.
+Found a vulnerability? Don't open an issue. Report it privately as described in the
+[security policy](https://github.com/c6svault/.github/blob/main/SECURITY.md).
