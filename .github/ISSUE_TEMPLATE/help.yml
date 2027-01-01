@@ -23,7 +23,7 @@ body:
     id: environment
     attributes:
       label: Version and environment
-      placeholder: "For example: Cerberus 0.5.3, macOS 15, Apple Silicon"
+      placeholder: "For example: c6s 0.7.24, macOS 15, Apple Silicon"
     validations:
       required: true
   - type: checkboxes

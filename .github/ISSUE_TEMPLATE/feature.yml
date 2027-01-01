@@ -9,8 +9,8 @@ body:
       label: Product surface
       options:
         - c6s CLI
-        - Cerberus for macOS
-        - Cerberus for iOS
+        - c6s for Mac
+        - c6s for iPhone
         - Web console
         - Agent skills or MCP
         - Organization and access management
