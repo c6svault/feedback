@@ -17,7 +17,7 @@ platform, release channel, and non-sensitive diagnostic details when relevant.
 
 Do not include passwords, API keys, tokens, private keys, recovery material, vault
 exports, unredacted logs, or personal data. For a suspected vulnerability, stop and
-follow the private process in the [security policy](https://github.com/c6shq/.github/blob/main/SECURITY.md).
+follow the private process in the [security policy](https://github.com/c6svault/.github/blob/main/SECURITY.md).
 
 Product source repositories remain private during the beta. This tracker contains no
 application source code.
